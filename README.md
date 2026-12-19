@@ -3,7 +3,7 @@
 ##Project Title
 Online Shopping System
 
-##Team Members
+##Team Members 
 •	Member 1: Project Manager
 •	Member 2: Developer
 •	Member 3: Tester
